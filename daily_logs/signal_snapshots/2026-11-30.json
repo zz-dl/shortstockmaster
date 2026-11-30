@@ -1,0 +1,1313 @@
+{
+  "date": "2026-11-30",
+  "source_app": "short_stockmaster",
+  "strategy": "daily_report_top10",
+  "rank_available": true,
+  "rank_status": "done",
+  "rank_total": 95,
+  "rank_error": "",
+  "scheduled_report_time": "14:45:00",
+  "generated_at_beijing": "2026-11-30 18:49:19",
+  "market_date": "2026-11-30",
+  "market_time": "2026-11-30 16:14:27",
+  "trade_execution_enabled": false,
+  "buy_execution_enabled": false,
+  "sell_execution_enabled": true,
+  "late_exit_enabled": true,
+  "records": [
+    {
+      "source_app": "short_stockmaster",
+      "strategy": "daily_report_top10",
+      "snapshot_date": "2026-11-30",
+      "snapshot_time": "18:49:19",
+      "sequence": 1,
+      "code": "000338",
+      "name": "潍柴动力",
+      "market": "A股",
+      "industry": "",
+      "rank": 1,
+      "score": 60,
+      "recommendation": "短线做多",
+      "signal_action": "daily_rank",
+      "price": 20.35,
+      "open": null,
+      "close": null,
+      "chg_pct": 2.01,
+      "vol_ratio": 1.27,
+      "turnover": 2.73,
+      "capital_net": 4.57,
+      "market_state": "",
+      "weights": {},
+      "factors": {},
+      "news": [],
+      "raw": {
+        "code": "000338",
+        "name": "潍柴动力",
+        "market": "A股",
+        "price": 20.35,
+        "chg_pct": 2.01,
+        "vol_ratio": 1.27,
+        "turnover": 2.73,
+        "capital_net": 4.57,
+        "score": 60,
+        "rec": "短线做多",
+        "rec_color": "#00cc55",
+        "fund_flow_analysis": {
+          "label": "强资金共振",
+          "rating": "bullish",
+          "score_delta": 30,
+          "summary": "主力资金、价格和量能同步确认，短线资金共振较强。",
+          "metrics": {
+            "rows": 5,
+            "today_net": 4.573,
+            "today_pct": 16.81,
+            "net3": 9.145,
+            "positive_days_3": 3,
+            "large_super_net": 4.573,
+            "large_net": 5.176,
+            "super_net": -0.603,
+            "small_net": -3.13,
+            "chg_pct": 2.01,
+            "vol_ratio": 1.27,
+            "turnover": 2.73
+          },
+          "drivers": [
+            "今日主力大幅净流入4.57亿",
+            "主力净占比16.8%较强",
+            "近3日主力合计净流入9.14亿",
+            "近3日主力连续净流入",
+            "超大单+大单合计净流入4.57亿",
+            "小单净流出，筹码向大资金集中",
+            "价格上涨+2.01%确认资金方向",
+            "量比1.3，活跃但未过热"
+          ],
+          "risks": []
+        },
+        "trade_plan": {
+          "decision": "尾盘确认",
+          "confidence": "高",
+          "position_pct": 20,
+          "buy_plan": "先观察，14:30-14:55 再确认；若仍在现价±1.0%内、未放量跳水、主力不转流出，再考虑买入。",
+          "sell_plan": "止损参考 19.7（约-3.2%）；止盈先看 21.67（约+6.5%）。若次日高开后量能跟不上或跌破买入日收盘/VWAP，优先减仓。最长持有3个交易日。",
+          "stop_loss_pct": 3.2,
+          "stop_loss_price": 19.7,
+          "take_profit_pct": 6.5,
+          "take_profit_price": 21.67,
+          "max_holding_days": 3,
+          "drivers": [
+            "量价温和放大",
+            "强资金共振",
+            "今日主力大幅净流入4.57亿",
+            "主力净占比16.8%较强"
+          ],
+          "risk_flags": [],
+          "invalidations": [
+            "跌破买入日收盘价或盘中VWAP",
+            "板块热度退潮或出现突发利空"
+          ],
+          "factor_scores": {
+            "technical": 25,
+            "capital": 30,
+            "market": 8,
+            "news": 12,
+            "risk": 0
+          },
+          "composite_score": 86.2
+        },
+        "decision": "尾盘确认",
+        "confidence": "高",
+        "position_pct": 20,
+        "quick_score": 58,
+        "quick_rec": "尾盘确认",
+        "quick_decision": "尾盘确认",
+        "market_sentiment": {
+          "score": 72,
+          "label": "极度贪婪",
+          "color": "#ff4444",
+          "details": [
+            {
+              "label": "上证",
+              "value": "+1.89%",
+              "code": "sh000001"
+            },
+            {
+              "label": "深证成指",
+              "value": "+3.14%",
+              "code": "sz399001"
+            },
+            {
+              "label": "创业板",
+              "value": "+4.02%",
+              "code": "sz399006"
+            },
+            {
+              "label": "VIX恐慌指数",
+              "value": "VIX 23.5 警惕"
+            },
+            {
+              "label": "外资情绪",
+              "value": "外资ETF 0.6% 中性"
+            }
+          ]
+        },
+        "detail_synced": true
+      },
+      "forward_returns": {
+        "next_open_pct": null,
+        "next_close_pct": null,
+        "return_5d_pct": null,
+        "return_20d_pct": null
+      }
+    },
+    {
+      "source_app": "short_stockmaster",
+      "strategy": "daily_report_top10",
+      "snapshot_date": "2026-11-30",
+      "snapshot_time": "18:49:19",
+      "sequence": 2,
+      "code": "300408",
+      "name": "三环集团",
+      "market": "A股",
+      "industry": "",
+      "rank": 2,
+      "score": 58,
+      "recommendation": "短线做多",
+      "signal_action": "daily_rank",
+      "price": 77.4,
+      "open": null,
+      "close": null,
+      "chg_pct": 4.52,
+      "vol_ratio": 1.63,
+      "turnover": 4.19,
+      "capital_net": 4.59,
+      "market_state": "",
+      "weights": {},
+      "factors": {},
+      "news": [],
+      "raw": {
+        "code": "300408",
+        "name": "三环集团",
+        "market": "A股",
+        "price": 77.4,
+        "chg_pct": 4.52,
+        "vol_ratio": 1.63,
+        "turnover": 4.19,
+        "capital_net": 4.59,
+        "score": 58,
+        "rec": "短线做多",
+        "rec_color": "#00cc55",
+        "fund_flow_analysis": {
+          "label": "强资金共振",
+          "rating": "bullish",
+          "score_delta": 30,
+          "summary": "主力资金、价格和量能同步确认，短线资金共振较强。",
+          "metrics": {
+            "rows": 5,
+            "today_net": 4.593,
+            "today_pct": 7.76,
+            "net3": 6.78,
+            "positive_days_3": 2,
+            "large_super_net": 4.594,
+            "large_net": 3.291,
+            "super_net": 1.303,
+            "small_net": -6.492,
+            "chg_pct": 4.52,
+            "vol_ratio": 1.63,
+            "turnover": 4.19
+          },
+          "drivers": [
+            "今日主力大幅净流入4.59亿",
+            "主力净占比7.8%",
+            "近3日主力合计净流入6.78亿",
+            "近3日有2日主力净流入",
+            "超大单+大单合计净流入4.59亿",
+            "小单净流出，筹码向大资金集中",
+            "价格上涨+4.52%确认资金方向",
+            "量比1.6，活跃但未过热"
+          ],
+          "risks": []
+        },
+        "trade_plan": {
+          "decision": "尾盘确认",
+          "confidence": "高",
+          "position_pct": 20,
+          "buy_plan": "先观察，14:30-14:55 再确认；若仍在现价±1.0%内、未放量跳水、主力不转流出，再考虑买入。",
+          "sell_plan": "止损参考 74.92（约-3.2%）；止盈先看 82.43（约+6.5%）。若次日高开后量能跟不上或跌破买入日收盘/VWAP，优先减仓。最长持有3个交易日。",
+          "stop_loss_pct": 3.2,
+          "stop_loss_price": 74.92,
+          "take_profit_pct": 6.5,
+          "take_profit_price": 82.43,
+          "max_holding_days": 3,
+          "drivers": [
+            "量价温和放大",
+            "换手活跃但未失控",
+            "强资金共振",
+            "今日主力大幅净流入4.59亿"
+          ],
+          "risk_flags": [],
+          "invalidations": [
+            "跌破买入日收盘价或盘中VWAP",
+            "板块热度退潮或出现突发利空"
+          ],
+          "factor_scores": {
+            "technical": 33,
+            "capital": 30,
+            "market": 8,
+            "news": 14,
+            "risk": 0
+          },
+          "composite_score": 87.8
+        },
+        "decision": "尾盘确认",
+        "confidence": "高",
+        "position_pct": 20,
+        "quick_score": 81,
+        "quick_rec": "尾盘确认",
+        "quick_decision": "尾盘确认",
+        "market_sentiment": {
+          "score": 72,
+          "label": "极度贪婪",
+          "color": "#ff4444",
+          "details": [
+            {
+              "label": "上证",
+              "value": "+1.89%",
+              "code": "sh000001"
+            },
+            {
+              "label": "深证成指",
+              "value": "+3.14%",
+              "code": "sz399001"
+            },
+            {
+              "label": "创业板",
+              "value": "+4.02%",
+              "code": "sz399006"
+            },
+            {
+              "label": "VIX恐慌指数",
+              "value": "VIX 23.5 警惕"
+            },
+            {
+              "label": "外资情绪",
+              "value": "外资ETF 0.6% 中性"
+            }
+          ]
+        },
+        "detail_synced": true
+      },
+      "forward_returns": {
+        "next_open_pct": null,
+        "next_close_pct": null,
+        "return_5d_pct": null,
+        "return_20d_pct": null
+      }
+    },
+    {
+      "source_app": "short_stockmaster",
+      "strategy": "daily_report_top10",
+      "snapshot_date": "2026-11-30",
+      "snapshot_time": "18:49:19",
+      "sequence": 3,
+      "code": "300058",
+      "name": "蓝色光标",
+      "market": "A股",
+      "industry": "",
+      "rank": 3,
+      "score": 47,
+      "recommendation": "短线做多",
+      "signal_action": "daily_rank",
+      "price": 12.98,
+      "open": null,
+      "close": null,
+      "chg_pct": 6.57,
+      "vol_ratio": 1.75,
+      "turnover": 11.49,
+      "capital_net": 3.15,
+      "market_state": "",
+      "weights": {},
+      "factors": {},
+      "news": [],
+      "raw": {
+        "code": "300058",
+        "name": "蓝色光标",
+        "market": "A股",
+        "price": 12.98,
+        "chg_pct": 6.57,
+        "vol_ratio": 1.75,
+        "turnover": 11.49,
+        "capital_net": 3.15,
+        "score": 47,
+        "rec": "短线做多",
+        "rec_color": "#00cc55",
+        "fund_flow_analysis": {
+          "label": "强资金共振",
+          "rating": "bullish",
+          "score_delta": 30,
+          "summary": "主力资金、价格和量能同步确认，短线资金共振较强。",
+          "metrics": {
+            "rows": 5,
+            "today_net": 3.151,
+            "today_pct": 6.29,
+            "net3": 4.272,
+            "positive_days_3": 2,
+            "large_super_net": 3.151,
+            "large_net": 1.362,
+            "super_net": 1.789,
+            "small_net": -2.098,
+            "chg_pct": 6.57,
+            "vol_ratio": 1.75,
+            "turnover": 11.49
+          },
+          "drivers": [
+            "今日主力大幅净流入3.15亿",
+            "主力净占比6.3%",
+            "近3日主力合计净流入4.27亿",
+            "近3日有2日主力净流入",
+            "超大单+大单合计净流入3.15亿",
+            "小单净流出，筹码向大资金集中",
+            "价格上涨+6.57%确认资金方向",
+            "量比1.8，活跃但未过热"
+          ],
+          "risks": []
+        },
+        "trade_plan": {
+          "decision": "尾盘确认",
+          "confidence": "高",
+          "position_pct": 20,
+          "buy_plan": "先观察，14:30-14:55 再确认；若仍在现价±1.0%内、未放量跳水、主力不转流出，再考虑买入。",
+          "sell_plan": "止损参考 12.56（约-3.2%）；止盈先看 13.82（约+6.5%）。若次日高开后量能跟不上或跌破买入日收盘/VWAP，优先减仓。最长持有3个交易日。",
+          "stop_loss_pct": 3.2,
+          "stop_loss_price": 12.56,
+          "take_profit_pct": 6.5,
+          "take_profit_price": 13.82,
+          "max_holding_days": 3,
+          "drivers": [
+            "换手活跃但未失控",
+            "强资金共振",
+            "今日主力大幅净流入3.15亿",
+            "主力净占比6.3%"
+          ],
+          "risk_flags": [],
+          "invalidations": [
+            "跌破买入日收盘价或盘中VWAP",
+            "板块热度退潮或出现突发利空"
+          ],
+          "factor_scores": {
+            "technical": 8,
+            "capital": 30,
+            "market": 8,
+            "news": 0,
+            "risk": 0
+          },
+          "composite_score": 63.1
+        },
+        "decision": "尾盘确认",
+        "confidence": "高",
+        "position_pct": 20,
+        "quick_score": 93,
+        "quick_rec": "尾盘确认",
+        "quick_decision": "尾盘确认",
+        "market_sentiment": {
+          "score": 72,
+          "label": "极度贪婪",
+          "color": "#ff4444",
+          "details": [
+            {
+              "label": "上证",
+              "value": "+1.89%",
+              "code": "sh000001"
+            },
+            {
+              "label": "深证成指",
+              "value": "+3.14%",
+              "code": "sz399001"
+            },
+            {
+              "label": "创业板",
+              "value": "+4.02%",
+              "code": "sz399006"
+            },
+            {
+              "label": "VIX恐慌指数",
+              "value": "VIX 23.5 警惕"
+            },
+            {
+              "label": "外资情绪",
+              "value": "外资ETF 0.6% 中性"
+            }
+          ]
+        },
+        "detail_synced": true
+      },
+      "forward_returns": {
+        "next_open_pct": null,
+        "next_close_pct": null,
+        "return_5d_pct": null,
+        "return_20d_pct": null
+      }
+    },
+    {
+      "source_app": "short_stockmaster",
+      "strategy": "daily_report_top10",
+      "snapshot_date": "2026-11-30",
+      "snapshot_time": "18:49:19",
+      "sequence": 4,
+      "code": "688008",
+      "name": "澜起科技",
+      "market": "A股",
+      "industry": "",
+      "rank": 4,
+      "score": 47,
+      "recommendation": "短线做多",
+      "signal_action": "daily_rank",
+      "price": 154.04,
+      "open": null,
+      "close": null,
+      "chg_pct": 6.6,
+      "vol_ratio": 1.68,
+      "turnover": 5.12,
+      "capital_net": 7.91,
+      "market_state": "",
+      "weights": {},
+      "factors": {},
+      "news": [],
+      "raw": {
+        "code": "688008",
+        "name": "澜起科技",
+        "market": "A股",
+        "price": 154.04,
+        "chg_pct": 6.6,
+        "vol_ratio": 1.68,
+        "turnover": 5.12,
+        "capital_net": 7.91,
+        "score": 47,
+        "rec": "短线做多",
+        "rec_color": "#00cc55",
+        "fund_flow_analysis": {
+          "label": "强资金共振",
+          "rating": "bullish",
+          "score_delta": 30,
+          "summary": "主力资金、价格和量能同步确认，短线资金共振较强。",
+          "metrics": {
+            "rows": 5,
+            "today_net": 7.907,
+            "today_pct": 9.01,
+            "net3": 13.756,
+            "positive_days_3": 2,
+            "large_super_net": 7.906,
+            "large_net": 5.216,
+            "super_net": 2.69,
+            "small_net": -5.297,
+            "chg_pct": 6.6,
+            "vol_ratio": 1.68,
+            "turnover": 5.12
+          },
+          "drivers": [
+            "今日主力大幅净流入7.91亿",
+            "主力净占比9.0%较强",
+            "近3日主力合计净流入13.76亿",
+            "近3日有2日主力净流入",
+            "超大单+大单合计净流入7.91亿",
+            "小单净流出，筹码向大资金集中",
+            "价格上涨+6.60%确认资金方向",
+            "量比1.7，活跃但未过热"
+          ],
+          "risks": []
+        },
+        "trade_plan": {
+          "decision": "尾盘确认",
+          "confidence": "高",
+          "position_pct": 20,
+          "buy_plan": "先观察，14:30-14:55 再确认；若仍在现价±1.0%内、未放量跳水、主力不转流出，再考虑买入。",
+          "sell_plan": "止损参考 149.11（约-3.2%）；止盈先看 164.05（约+6.5%）。若次日高开后量能跟不上或跌破买入日收盘/VWAP，优先减仓。最长持有3个交易日。",
+          "stop_loss_pct": 3.2,
+          "stop_loss_price": 149.11,
+          "take_profit_pct": 6.5,
+          "take_profit_price": 164.05,
+          "max_holding_days": 3,
+          "drivers": [
+            "换手活跃但未失控",
+            "强资金共振",
+            "今日主力大幅净流入7.91亿",
+            "主力净占比9.0%较强"
+          ],
+          "risk_flags": [],
+          "invalidations": [
+            "跌破买入日收盘价或盘中VWAP",
+            "板块热度退潮或出现突发利空"
+          ],
+          "factor_scores": {
+            "technical": 8,
+            "capital": 30,
+            "market": 8,
+            "news": 0,
+            "risk": 0
+          },
+          "composite_score": 63.1
+        },
+        "decision": "尾盘确认",
+        "confidence": "高",
+        "position_pct": 20,
+        "quick_score": 89,
+        "quick_rec": "尾盘确认",
+        "quick_decision": "尾盘确认",
+        "market_sentiment": {
+          "score": 72,
+          "label": "极度贪婪",
+          "color": "#ff4444",
+          "details": [
+            {
+              "label": "上证",
+              "value": "+1.89%",
+              "code": "sh000001"
+            },
+            {
+              "label": "深证成指",
+              "value": "+3.14%",
+              "code": "sz399001"
+            },
+            {
+              "label": "创业板",
+              "value": "+4.02%",
+              "code": "sz399006"
+            },
+            {
+              "label": "VIX恐慌指数",
+              "value": "VIX 23.5 警惕"
+            },
+            {
+              "label": "外资情绪",
+              "value": "外资ETF 0.6% 中性"
+            }
+          ]
+        },
+        "detail_synced": true
+      },
+      "forward_returns": {
+        "next_open_pct": null,
+        "next_close_pct": null,
+        "return_5d_pct": null,
+        "return_20d_pct": null
+      }
+    },
+    {
+      "source_app": "short_stockmaster",
+      "strategy": "daily_report_top10",
+      "snapshot_date": "2026-11-30",
+      "snapshot_time": "18:49:19",
+      "sequence": 5,
+      "code": "601601",
+      "name": "中国太保",
+      "market": "A股",
+      "industry": "",
+      "rank": 5,
+      "score": 39,
+      "recommendation": "偏多观望",
+      "signal_action": "daily_rank",
+      "price": 33.8,
+      "open": null,
+      "close": null,
+      "chg_pct": 4.26,
+      "vol_ratio": 1.82,
+      "turnover": 1.01,
+      "capital_net": 3.02,
+      "market_state": "",
+      "weights": {},
+      "factors": {},
+      "news": [],
+      "raw": {
+        "code": "601601",
+        "name": "中国太保",
+        "market": "A股",
+        "price": 33.8,
+        "chg_pct": 4.26,
+        "vol_ratio": 1.82,
+        "turnover": 1.01,
+        "capital_net": 3.02,
+        "score": 39,
+        "rec": "偏多观望",
+        "rec_color": "#55ee99",
+        "fund_flow_analysis": {
+          "label": "温和流入",
+          "rating": "bullish",
+          "score_delta": 16,
+          "summary": "主力资金温和流入，但需要价格和板块继续确认。",
+          "metrics": {
+            "rows": 5,
+            "today_net": 3.022,
+            "today_pct": 13.11,
+            "net3": 1.631,
+            "positive_days_3": 1,
+            "large_super_net": 3.022,
+            "large_net": 1.93,
+            "super_net": 1.092,
+            "small_net": -1.931,
+            "chg_pct": 4.26,
+            "vol_ratio": 1.82,
+            "turnover": 1.01
+          },
+          "drivers": [
+            "今日主力大幅净流入3.02亿",
+            "主力净占比13.1%较强",
+            "近3日主力持续偏流入1.63亿",
+            "超大单+大单合计净流入3.02亿",
+            "小单净流出，筹码向大资金集中",
+            "价格上涨+4.26%确认资金方向",
+            "量比1.8，活跃但未过热"
+          ],
+          "risks": []
+        },
+        "trade_plan": {
+          "decision": "尾盘确认",
+          "confidence": "中",
+          "position_pct": 15,
+          "buy_plan": "先观察，14:30-14:55 再确认；若仍在现价±1.0%内、未放量跳水、主力不转流出，再考虑买入。",
+          "sell_plan": "止损参考 32.92（约-2.6%）；止盈先看 35.42（约+4.8%）。若次日高开后量能跟不上或跌破买入日收盘/VWAP，优先减仓。最长持有3个交易日。",
+          "stop_loss_pct": 2.6,
+          "stop_loss_price": 32.92,
+          "take_profit_pct": 4.8,
+          "take_profit_price": 35.42,
+          "max_holding_days": 3,
+          "drivers": [
+            "量价温和放大",
+            "温和流入",
+            "今日主力大幅净流入3.02亿",
+            "主力净占比13.1%较强"
+          ],
+          "risk_flags": [],
+          "invalidations": [
+            "跌破买入日收盘价或盘中VWAP",
+            "板块热度退潮或出现突发利空"
+          ],
+          "factor_scores": {
+            "technical": 25,
+            "capital": 16,
+            "market": 8,
+            "news": 0,
+            "risk": 0
+          },
+          "composite_score": 56.1
+        },
+        "decision": "尾盘确认",
+        "confidence": "中",
+        "position_pct": 15,
+        "quick_score": 64,
+        "quick_rec": "尾盘确认",
+        "quick_decision": "尾盘确认",
+        "market_sentiment": {
+          "score": 72,
+          "label": "极度贪婪",
+          "color": "#ff4444",
+          "details": [
+            {
+              "label": "上证",
+              "value": "+1.89%",
+              "code": "sh000001"
+            },
+            {
+              "label": "深证成指",
+              "value": "+3.14%",
+              "code": "sz399001"
+            },
+            {
+              "label": "创业板",
+              "value": "+4.02%",
+              "code": "sz399006"
+            },
+            {
+              "label": "VIX恐慌指数",
+              "value": "VIX 23.5 警惕"
+            },
+            {
+              "label": "外资情绪",
+              "value": "外资ETF 0.6% 中性"
+            }
+          ]
+        },
+        "detail_synced": true
+      },
+      "forward_returns": {
+        "next_open_pct": null,
+        "next_close_pct": null,
+        "return_5d_pct": null,
+        "return_20d_pct": null
+      }
+    },
+    {
+      "source_app": "short_stockmaster",
+      "strategy": "daily_report_top10",
+      "snapshot_date": "2026-11-30",
+      "snapshot_time": "18:49:19",
+      "sequence": 6,
+      "code": "601318",
+      "name": "中国平安",
+      "market": "A股",
+      "industry": "",
+      "rank": 6,
+      "score": 35,
+      "recommendation": "偏多观望",
+      "signal_action": "daily_rank",
+      "price": 55.8,
+      "open": null,
+      "close": null,
+      "chg_pct": 1.44,
+      "vol_ratio": 1.37,
+      "turnover": 1.02,
+      "capital_net": 5.78,
+      "market_state": "",
+      "weights": {},
+      "factors": {},
+      "news": [],
+      "raw": {
+        "code": "601318",
+        "name": "中国平安",
+        "market": "A股",
+        "price": 55.8,
+        "chg_pct": 1.44,
+        "vol_ratio": 1.37,
+        "turnover": 1.02,
+        "capital_net": 5.78,
+        "score": 35,
+        "rec": "偏多观望",
+        "rec_color": "#55ee99",
+        "fund_flow_analysis": {
+          "label": "强资金共振",
+          "rating": "bullish",
+          "score_delta": 30,
+          "summary": "主力资金、价格和量能同步确认，短线资金共振较强。",
+          "metrics": {
+            "rows": 5,
+            "today_net": 5.783,
+            "today_pct": 9.54,
+            "net3": 6.758,
+            "positive_days_3": 2,
+            "large_super_net": 5.782,
+            "large_net": 2.827,
+            "super_net": 2.955,
+            "small_net": -0.821,
+            "chg_pct": 1.44,
+            "vol_ratio": 1.37,
+            "turnover": 1.02
+          },
+          "drivers": [
+            "今日主力大幅净流入5.78亿",
+            "主力净占比9.5%较强",
+            "近3日主力合计净流入6.76亿",
+            "近3日有2日主力净流入",
+            "超大单+大单合计净流入5.78亿",
+            "小单净流出，筹码向大资金集中",
+            "价格上涨+1.44%确认资金方向",
+            "量比1.4，活跃但未过热"
+          ],
+          "risks": []
+        },
+        "trade_plan": {
+          "decision": "尾盘确认",
+          "confidence": "中",
+          "position_pct": 15,
+          "buy_plan": "先观察，14:30-14:55 再确认；若仍在现价±1.0%内、未放量跳水、主力不转流出，再考虑买入。",
+          "sell_plan": "止损参考 54.35（约-2.6%）；止盈先看 58.48（约+4.8%）。若次日高开后量能跟不上或跌破买入日收盘/VWAP，优先减仓。最长持有3个交易日。",
+          "stop_loss_pct": 2.6,
+          "stop_loss_price": 54.35,
+          "take_profit_pct": 4.8,
+          "take_profit_price": 58.48,
+          "max_holding_days": 3,
+          "drivers": [
+            "低位启动观察",
+            "强资金共振",
+            "今日主力大幅净流入5.78亿",
+            "主力净占比9.5%较强"
+          ],
+          "risk_flags": [],
+          "invalidations": [
+            "跌破买入日收盘价或盘中VWAP",
+            "板块热度退潮或出现突发利空"
+          ],
+          "factor_scores": {
+            "technical": 12,
+            "capital": 30,
+            "market": 8,
+            "news": 0,
+            "risk": 0
+          },
+          "composite_score": 52.5
+        },
+        "decision": "尾盘确认",
+        "confidence": "中",
+        "position_pct": 15,
+        "quick_score": 58,
+        "quick_rec": "尾盘确认",
+        "quick_decision": "尾盘确认",
+        "market_sentiment": {
+          "score": 72,
+          "label": "极度贪婪",
+          "color": "#ff4444",
+          "details": [
+            {
+              "label": "上证",
+              "value": "+1.89%",
+              "code": "sh000001"
+            },
+            {
+              "label": "深证成指",
+              "value": "+3.14%",
+              "code": "sz399001"
+            },
+            {
+              "label": "创业板",
+              "value": "+4.02%",
+              "code": "sz399006"
+            },
+            {
+              "label": "VIX恐慌指数",
+              "value": "VIX 23.5 警惕"
+            },
+            {
+              "label": "外资情绪",
+              "value": "外资ETF 0.6% 中性"
+            }
+          ]
+        },
+        "detail_synced": true
+      },
+      "forward_returns": {
+        "next_open_pct": null,
+        "next_close_pct": null,
+        "return_5d_pct": null,
+        "return_20d_pct": null
+      }
+    },
+    {
+      "source_app": "short_stockmaster",
+      "strategy": "daily_report_top10",
+      "snapshot_date": "2026-11-30",
+      "snapshot_time": "18:49:19",
+      "sequence": 7,
+      "code": "600150",
+      "name": "中国船舶",
+      "market": "A股",
+      "industry": "",
+      "rank": 7,
+      "score": 35,
+      "recommendation": "偏多观望",
+      "signal_action": "daily_rank",
+      "price": 35.84,
+      "open": null,
+      "close": null,
+      "chg_pct": 1.56,
+      "vol_ratio": 1.43,
+      "turnover": 1.3,
+      "capital_net": 3.49,
+      "market_state": "",
+      "weights": {},
+      "factors": {},
+      "news": [],
+      "raw": {
+        "code": "600150",
+        "name": "中国船舶",
+        "market": "A股",
+        "price": 35.84,
+        "chg_pct": 1.56,
+        "vol_ratio": 1.43,
+        "turnover": 1.3,
+        "capital_net": 3.49,
+        "score": 35,
+        "rec": "偏多观望",
+        "rec_color": "#55ee99",
+        "fund_flow_analysis": {
+          "label": "强资金共振",
+          "rating": "bullish",
+          "score_delta": 30,
+          "summary": "主力资金、价格和量能同步确认，短线资金共振较强。",
+          "metrics": {
+            "rows": 5,
+            "today_net": 3.494,
+            "today_pct": 10.08,
+            "net3": 2.87,
+            "positive_days_3": 2,
+            "large_super_net": 3.494,
+            "large_net": 0.939,
+            "super_net": 2.555,
+            "small_net": -2.076,
+            "chg_pct": 1.56,
+            "vol_ratio": 1.43,
+            "turnover": 1.3
+          },
+          "drivers": [
+            "今日主力大幅净流入3.49亿",
+            "主力净占比10.1%较强",
+            "近3日主力合计净流入2.87亿",
+            "近3日有2日主力净流入",
+            "超大单+大单合计净流入3.49亿",
+            "小单净流出，筹码向大资金集中",
+            "价格上涨+1.56%确认资金方向",
+            "量比1.4，活跃但未过热"
+          ],
+          "risks": []
+        },
+        "trade_plan": {
+          "decision": "尾盘确认",
+          "confidence": "中",
+          "position_pct": 15,
+          "buy_plan": "先观察，14:30-14:55 再确认；若仍在现价±1.0%内、未放量跳水、主力不转流出，再考虑买入。",
+          "sell_plan": "止损参考 34.91（约-2.6%）；止盈先看 37.56（约+4.8%）。若次日高开后量能跟不上或跌破买入日收盘/VWAP，优先减仓。最长持有3个交易日。",
+          "stop_loss_pct": 2.6,
+          "stop_loss_price": 34.91,
+          "take_profit_pct": 4.8,
+          "take_profit_price": 37.56,
+          "max_holding_days": 3,
+          "drivers": [
+            "低位启动观察",
+            "强资金共振",
+            "今日主力大幅净流入3.49亿",
+            "主力净占比10.1%较强"
+          ],
+          "risk_flags": [],
+          "invalidations": [
+            "跌破买入日收盘价或盘中VWAP",
+            "板块热度退潮或出现突发利空"
+          ],
+          "factor_scores": {
+            "technical": 12,
+            "capital": 30,
+            "market": 8,
+            "news": 0,
+            "risk": 0
+          },
+          "composite_score": 52.5
+        },
+        "decision": "尾盘确认",
+        "confidence": "中",
+        "position_pct": 15,
+        "quick_score": 58,
+        "quick_rec": "尾盘确认",
+        "quick_decision": "尾盘确认",
+        "market_sentiment": {
+          "score": 72,
+          "label": "极度贪婪",
+          "color": "#ff4444",
+          "details": [
+            {
+              "label": "上证",
+              "value": "+1.89%",
+              "code": "sh000001"
+            },
+            {
+              "label": "深证成指",
+              "value": "+3.14%",
+              "code": "sz399001"
+            },
+            {
+              "label": "创业板",
+              "value": "+4.02%",
+              "code": "sz399006"
+            },
+            {
+              "label": "VIX恐慌指数",
+              "value": "VIX 23.5 警惕"
+            },
+            {
+              "label": "外资情绪",
+              "value": "外资ETF 0.6% 中性"
+            }
+          ]
+        },
+        "detail_synced": true
+      },
+      "forward_returns": {
+        "next_open_pct": null,
+        "next_close_pct": null,
+        "return_5d_pct": null,
+        "return_20d_pct": null
+      }
+    },
+    {
+      "source_app": "short_stockmaster",
+      "strategy": "daily_report_top10",
+      "snapshot_date": "2026-11-30",
+      "snapshot_time": "18:49:19",
+      "sequence": 8,
+      "code": "688012",
+      "name": "中微公司",
+      "market": "A股",
+      "industry": "",
+      "rank": 8,
+      "score": 33,
+      "recommendation": "偏多观望",
+      "signal_action": "daily_rank",
+      "price": 286.02,
+      "open": null,
+      "close": null,
+      "chg_pct": 6.29,
+      "vol_ratio": 1.62,
+      "turnover": 4.47,
+      "capital_net": 5.41,
+      "market_state": "",
+      "weights": {},
+      "factors": {},
+      "news": [],
+      "raw": {
+        "code": "688012",
+        "name": "中微公司",
+        "market": "A股",
+        "price": 286.02,
+        "chg_pct": 6.29,
+        "vol_ratio": 1.62,
+        "turnover": 4.47,
+        "capital_net": 5.41,
+        "score": 33,
+        "rec": "偏多观望",
+        "rec_color": "#55ee99",
+        "fund_flow_analysis": {
+          "label": "温和流入",
+          "rating": "bullish",
+          "score_delta": 16,
+          "summary": "主力资金温和流入，但需要价格和板块继续确认。",
+          "metrics": {
+            "rows": 5,
+            "today_net": 5.406,
+            "today_pct": 4.63,
+            "net3": 6.236,
+            "positive_days_3": 2,
+            "large_super_net": 5.406,
+            "large_net": 8.157,
+            "super_net": -2.751,
+            "small_net": -0.31,
+            "chg_pct": 6.29,
+            "vol_ratio": 1.62,
+            "turnover": 4.47
+          },
+          "drivers": [
+            "今日主力大幅净流入5.41亿",
+            "近3日主力合计净流入6.24亿",
+            "近3日有2日主力净流入",
+            "超大单+大单合计净流入5.41亿",
+            "小单净流出，筹码向大资金集中",
+            "价格上涨+6.29%确认资金方向",
+            "量比1.6，活跃但未过热"
+          ],
+          "risks": []
+        },
+        "trade_plan": {
+          "decision": "尾盘确认",
+          "confidence": "中",
+          "position_pct": 15,
+          "buy_plan": "先观察，14:30-14:55 再确认；若仍在现价±1.0%内、未放量跳水、主力不转流出，再考虑买入。",
+          "sell_plan": "止损参考 278.58（约-2.6%）；止盈先看 299.75（约+4.8%）。若次日高开后量能跟不上或跌破买入日收盘/VWAP，优先减仓。最长持有3个交易日。",
+          "stop_loss_pct": 2.6,
+          "stop_loss_price": 278.58,
+          "take_profit_pct": 4.8,
+          "take_profit_price": 299.75,
+          "max_holding_days": 3,
+          "drivers": [
+            "量价温和放大",
+            "换手活跃但未失控",
+            "温和流入",
+            "今日主力大幅净流入5.41亿"
+          ],
+          "risk_flags": [],
+          "invalidations": [
+            "跌破买入日收盘价或盘中VWAP",
+            "板块热度退潮或出现突发利空"
+          ],
+          "factor_scores": {
+            "technical": 33,
+            "capital": 16,
+            "market": 8,
+            "news": 0,
+            "risk": 0
+          },
+          "composite_score": 53.0
+        },
+        "decision": "尾盘确认",
+        "confidence": "中",
+        "position_pct": 15,
+        "quick_score": 71,
+        "quick_rec": "尾盘确认",
+        "quick_decision": "尾盘确认",
+        "market_sentiment": {
+          "score": 72,
+          "label": "极度贪婪",
+          "color": "#ff4444",
+          "details": [
+            {
+              "label": "上证",
+              "value": "+1.89%",
+              "code": "sh000001"
+            },
+            {
+              "label": "深证成指",
+              "value": "+3.14%",
+              "code": "sz399001"
+            },
+            {
+              "label": "创业板",
+              "value": "+4.02%",
+              "code": "sz399006"
+            },
+            {
+              "label": "VIX恐慌指数",
+              "value": "VIX 23.5 警惕"
+            },
+            {
+              "label": "外资情绪",
+              "value": "外资ETF 0.6% 中性"
+            }
+          ]
+        },
+        "detail_synced": true
+      },
+      "forward_returns": {
+        "next_open_pct": null,
+        "next_close_pct": null,
+        "return_5d_pct": null,
+        "return_20d_pct": null
+      }
+    },
+    {
+      "source_app": "short_stockmaster",
+      "strategy": "daily_report_top10",
+      "snapshot_date": "2026-11-30",
+      "snapshot_time": "18:49:19",
+      "sequence": 9,
+      "code": "300757",
+      "name": "罗博特科",
+      "market": "A股",
+      "industry": "",
+      "rank": 9,
+      "score": 30,
+      "recommendation": "偏多观望",
+      "signal_action": "daily_rank",
+      "price": 273.0,
+      "open": null,
+      "close": null,
+      "chg_pct": 4.92,
+      "vol_ratio": 1.33,
+      "turnover": 9.94,
+      "capital_net": 2.96,
+      "market_state": "",
+      "weights": {},
+      "factors": {},
+      "news": [],
+      "raw": {
+        "code": "300757",
+        "name": "罗博特科",
+        "market": "A股",
+        "price": 273.0,
+        "chg_pct": 4.92,
+        "vol_ratio": 1.33,
+        "turnover": 9.94,
+        "capital_net": 2.96,
+        "score": 30,
+        "rec": "偏多观望",
+        "rec_color": "#55ee99",
+        "fund_flow_analysis": {
+          "label": "强资金共振",
+          "rating": "bullish",
+          "score_delta": 30,
+          "summary": "主力资金、价格和量能同步确认，短线资金共振较强。",
+          "metrics": {
+            "rows": 5,
+            "today_net": 2.961,
+            "today_pct": 7.0,
+            "net3": 9.304,
+            "positive_days_3": 3,
+            "large_super_net": 2.961,
+            "large_net": 2.554,
+            "super_net": 0.407,
+            "small_net": -3.198,
+            "chg_pct": 4.92,
+            "vol_ratio": 1.33,
+            "turnover": 9.94
+          },
+          "drivers": [
+            "今日主力大幅净流入2.96亿",
+            "主力净占比7.0%",
+            "近3日主力合计净流入9.30亿",
+            "近3日主力连续净流入",
+            "超大单+大单合计净流入2.96亿",
+            "小单净流出，筹码向大资金集中",
+            "价格上涨+4.92%确认资金方向",
+            "量比1.3，活跃但未过热"
+          ],
+          "risks": []
+        },
+        "trade_plan": {
+          "decision": "尾盘确认",
+          "confidence": "中",
+          "position_pct": 15,
+          "buy_plan": "先观察，14:30-14:55 再确认；若仍在现价±1.0%内、未放量跳水、主力不转流出，再考虑买入。",
+          "sell_plan": "止损参考 265.9（约-2.6%）；止盈先看 286.1（约+4.8%）。若次日高开后量能跟不上或跌破买入日收盘/VWAP，优先减仓。最长持有3个交易日。",
+          "stop_loss_pct": 2.6,
+          "stop_loss_price": 265.9,
+          "take_profit_pct": 4.8,
+          "take_profit_price": 286.1,
+          "max_holding_days": 3,
+          "drivers": [
+            "量价温和放大",
+            "换手活跃但未失控",
+            "强资金共振",
+            "今日主力大幅净流入2.96亿"
+          ],
+          "risk_flags": [],
+          "invalidations": [
+            "跌破买入日收盘价或盘中VWAP",
+            "板块热度退潮或出现突发利空"
+          ],
+          "factor_scores": {
+            "technical": 33,
+            "capital": 30,
+            "market": 8,
+            "news": 0,
+            "risk": 0
+          },
+          "composite_score": 54.8
+        },
+        "decision": "尾盘确认",
+        "confidence": "中",
+        "position_pct": 15,
+        "quick_score": 79,
+        "quick_rec": "尾盘确认",
+        "quick_decision": "尾盘确认",
+        "market_sentiment": {
+          "score": 72,
+          "label": "极度贪婪",
+          "color": "#ff4444",
+          "details": [
+            {
+              "label": "上证",
+              "value": "+1.89%",
+              "code": "sh000001"
+            },
+            {
+              "label": "深证成指",
+              "value": "+3.14%",
+              "code": "sz399001"
+            },
+            {
+              "label": "创业板",
+              "value": "+4.02%",
+              "code": "sz399006"
+            },
+            {
+              "label": "VIX恐慌指数",
+              "value": "VIX 23.5 警惕"
+            },
+            {
+              "label": "外资情绪",
+              "value": "外资ETF 0.6% 中性"
+            }
+          ]
+        },
+        "detail_synced": true
+      },
+      "forward_returns": {
+        "next_open_pct": null,
+        "next_close_pct": null,
+        "return_5d_pct": null,
+        "return_20d_pct": null
+      }
+    }
+  ]
+}
