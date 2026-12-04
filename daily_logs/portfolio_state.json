@@ -1,6 +1,291 @@
 {
   "created": "2026-05-19",
-  "positions": [],
+  "positions": [
+    {
+      "code": "002093",
+      "name": "国脉科技",
+      "market": "A股",
+      "tk": "sz002093",
+      "score": 60,
+      "rec": "短线做多",
+      "entry_price": 7.54,
+      "entry_date": "2026-12-04",
+      "buy_time": "14:44:59",
+      "amount": 10000,
+      "shares": 1326.26,
+      "cur_price": 7.54,
+      "chg_today": 1.07,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "rank_at_buy": 2,
+      "score_at_buy": 60,
+      "rec_at_buy": "短线做多",
+      "decision_at_buy": "买入",
+      "trade_plan_at_buy": {
+        "decision": "买入",
+        "confidence": "高",
+        "position_pct": 20,
+        "buy_plan": "14:30-14:55 已进入确认窗口；价格不跌破日内均价/VWAP且主力仍净流入时，小仓买入。",
+        "sell_plan": "止损参考 7.3（约-3.2%）；止盈先看 8.03（约+6.5%）。若次日高开后量能跟不上或跌破买入日收盘/VWAP，优先减仓。最长持有3个交易日。",
+        "stop_loss_pct": 3.2,
+        "stop_loss_price": 7.3,
+        "take_profit_pct": 6.5,
+        "take_profit_price": 8.03,
+        "max_holding_days": 3,
+        "drivers": [
+          "换手活跃但未失控",
+          "强资金共振",
+          "今日主力净流入0.82亿",
+          "主力净占比32.9%较强"
+        ],
+        "risk_flags": [
+          "市场情绪恐慌"
+        ],
+        "invalidations": [
+          "市场情绪恐慌",
+          "跌破买入日收盘价或盘中VWAP",
+          "板块热度退潮或出现突发利空"
+        ],
+        "factor_scores": {
+          "technical": 8,
+          "capital": 30,
+          "market": -14,
+          "news": 14,
+          "risk": 0
+        },
+        "composite_score": 73.3
+      },
+      "bought_today": true
+    },
+    {
+      "code": "300130",
+      "name": "新国都",
+      "market": "A股",
+      "tk": "sz300130",
+      "score": 56,
+      "rec": "短线做多",
+      "entry_price": 17.89,
+      "entry_date": "2026-12-04",
+      "buy_time": "14:44:59",
+      "amount": 10000,
+      "shares": 558.97,
+      "cur_price": 17.89,
+      "chg_today": 3.65,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "rank_at_buy": 3,
+      "score_at_buy": 56,
+      "rec_at_buy": "短线做多",
+      "decision_at_buy": "买入",
+      "trade_plan_at_buy": {
+        "decision": "买入",
+        "confidence": "高",
+        "position_pct": 20,
+        "buy_plan": "14:30-14:55 已进入确认窗口；价格不跌破日内均价/VWAP且主力仍净流入时，小仓买入。",
+        "sell_plan": "止损参考 17.32（约-3.2%）；止盈先看 19.05（约+6.5%）。若次日高开后量能跟不上或跌破买入日收盘/VWAP，优先减仓。最长持有3个交易日。",
+        "stop_loss_pct": 3.2,
+        "stop_loss_price": 17.32,
+        "take_profit_pct": 6.5,
+        "take_profit_price": 19.05,
+        "max_holding_days": 3,
+        "drivers": [
+          "量价温和放大",
+          "换手活跃但未失控",
+          "温和流入",
+          "今日主力温和净流入0.42亿"
+        ],
+        "risk_flags": [
+          "市场情绪恐慌"
+        ],
+        "invalidations": [
+          "市场情绪恐慌",
+          "跌破买入日收盘价或盘中VWAP",
+          "板块热度退潮或出现突发利空"
+        ],
+        "factor_scores": {
+          "technical": 33,
+          "capital": 16,
+          "market": -14,
+          "news": 0,
+          "risk": 0
+        },
+        "composite_score": 68.2
+      },
+      "bought_today": true
+    },
+    {
+      "code": "000802",
+      "name": "北京文化",
+      "market": "A股",
+      "tk": "sz000802",
+      "score": 51,
+      "rec": "短线做多",
+      "entry_price": 3.57,
+      "entry_date": "2026-12-04",
+      "buy_time": "14:44:59",
+      "amount": 10000,
+      "shares": 2801.12,
+      "cur_price": 3.57,
+      "chg_today": 1.7,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "rank_at_buy": 4,
+      "score_at_buy": 51,
+      "rec_at_buy": "短线做多",
+      "decision_at_buy": "买入",
+      "trade_plan_at_buy": {
+        "decision": "买入",
+        "confidence": "中",
+        "position_pct": 10,
+        "buy_plan": "14:30-14:55 已进入确认窗口；价格不跌破日内均价/VWAP且主力仍净流入时，小仓买入。",
+        "sell_plan": "止损参考 3.48（约-2.6%）；止盈先看 3.74（约+4.8%）。若次日高开后量能跟不上或跌破买入日收盘/VWAP，优先减仓。最长持有3个交易日。",
+        "stop_loss_pct": 2.6,
+        "stop_loss_price": 3.48,
+        "take_profit_pct": 4.8,
+        "take_profit_price": 3.74,
+        "max_holding_days": 3,
+        "drivers": [
+          "低位启动观察",
+          "吸筹观察",
+          "今日主力温和净流入0.44亿",
+          "主力净占比13.9%较强"
+        ],
+        "risk_flags": [
+          "换手16.3%偏高",
+          "市场情绪恐慌"
+        ],
+        "invalidations": [
+          "换手16.3%偏高",
+          "市场情绪恐慌",
+          "跌破买入日收盘价或盘中VWAP",
+          "板块热度退潮或出现突发利空"
+        ],
+        "factor_scores": {
+          "technical": 12,
+          "capital": 18,
+          "market": -14,
+          "news": 14,
+          "risk": 0
+        },
+        "composite_score": 61.5
+      },
+      "bought_today": true
+    },
+    {
+      "code": "002017",
+      "name": "东信和平",
+      "market": "A股",
+      "tk": "sz002017",
+      "score": 46,
+      "rec": "短线做多",
+      "entry_price": 13.47,
+      "entry_date": "2026-12-04",
+      "buy_time": "14:44:59",
+      "amount": 10000,
+      "shares": 742.39,
+      "cur_price": 13.47,
+      "chg_today": 3.54,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "rank_at_buy": 6,
+      "score_at_buy": 46,
+      "rec_at_buy": "短线做多",
+      "decision_at_buy": "买入",
+      "trade_plan_at_buy": {
+        "decision": "买入",
+        "confidence": "中",
+        "position_pct": 10,
+        "buy_plan": "14:30-14:55 已进入确认窗口；价格不跌破日内均价/VWAP且主力仍净流入时，小仓买入。",
+        "sell_plan": "止损参考 13.12（约-2.6%）；止盈先看 14.12（约+4.8%）。若次日高开后量能跟不上或跌破买入日收盘/VWAP，优先减仓。最长持有3个交易日。",
+        "stop_loss_pct": 2.6,
+        "stop_loss_price": 13.12,
+        "take_profit_pct": 4.8,
+        "take_profit_price": 14.12,
+        "max_holding_days": 3,
+        "drivers": [
+          "温和流入",
+          "今日主力温和净流入0.55亿",
+          "主力净占比11.8%较强",
+          "消息面偏多"
+        ],
+        "risk_flags": [
+          "市场情绪恐慌"
+        ],
+        "invalidations": [
+          "市场情绪恐慌",
+          "跌破买入日收盘价或盘中VWAP",
+          "板块热度退潮或出现突发利空"
+        ],
+        "factor_scores": {
+          "technical": 0,
+          "capital": 16,
+          "market": -14,
+          "news": 12,
+          "risk": 0
+        },
+        "composite_score": 50.9
+      },
+      "bought_today": true
+    },
+    {
+      "code": "002069",
+      "name": "獐子岛",
+      "market": "A股",
+      "tk": "sz002069",
+      "score": 43,
+      "rec": "短线做多",
+      "entry_price": 4.0,
+      "entry_date": "2026-12-04",
+      "buy_time": "14:44:59",
+      "amount": 10000,
+      "shares": 2500.0,
+      "cur_price": 4.0,
+      "chg_today": 6.95,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "rank_at_buy": 7,
+      "score_at_buy": 43,
+      "rec_at_buy": "短线做多",
+      "decision_at_buy": "买入",
+      "trade_plan_at_buy": {
+        "decision": "买入",
+        "confidence": "中",
+        "position_pct": 10,
+        "buy_plan": "14:30-14:55 已进入确认窗口；价格不跌破日内均价/VWAP且主力仍净流入时，小仓买入。",
+        "sell_plan": "止损参考 3.9（约-2.6%）；止盈先看 4.19（约+4.8%）。若次日高开后量能跟不上或跌破买入日收盘/VWAP，优先减仓。最长持有3个交易日。",
+        "stop_loss_pct": 2.6,
+        "stop_loss_price": 3.9,
+        "take_profit_pct": 4.8,
+        "take_profit_price": 4.19,
+        "max_holding_days": 3,
+        "drivers": [
+          "温和流入",
+          "今日主力温和净流入0.48亿",
+          "主力净占比26.0%较强",
+          "消息面偏多"
+        ],
+        "risk_flags": [
+          "换手15.7%偏高",
+          "市场情绪恐慌"
+        ],
+        "invalidations": [
+          "换手15.7%偏高",
+          "市场情绪恐慌",
+          "跌破买入日收盘价或盘中VWAP",
+          "板块热度退潮或出现突发利空"
+        ],
+        "factor_scores": {
+          "technical": 0,
+          "capital": 16,
+          "market": -14,
+          "news": 12,
+          "risk": 0
+        },
+        "composite_score": 47.9
+      },
+      "bought_today": true
+    }
+  ],
   "history": [
     {
       "date": "2026-05-19",
@@ -840,6 +1125,12 @@
       "date": "2026-12-03",
       "total_pnl": 0,
       "pct": 0,
+      "anomalies": 0
+    },
+    {
+      "date": "2026-12-04",
+      "total_pnl": 0.0,
+      "pct": 0.0,
       "anomalies": 0
     }
   ]
