@@ -13,10 +13,10 @@
       "buy_time": "14:44:59",
       "amount": 10000,
       "shares": 1326.26,
-      "cur_price": 7.73,
-      "chg_today": -0.9,
-      "pnl": 251.99,
-      "pnl_pct": 2.52,
+      "cur_price": 7.43,
+      "chg_today": -3.88,
+      "pnl": -145.89,
+      "pnl_pct": -1.46,
       "rank_at_buy": 2,
       "score_at_buy": 60,
       "rec_at_buy": "短线做多",
@@ -69,10 +69,10 @@
       "buy_time": "14:44:59",
       "amount": 10000,
       "shares": 558.97,
-      "cur_price": 17.58,
-      "chg_today": -2.06,
-      "pnl": -173.28,
-      "pnl_pct": -1.73,
+      "cur_price": 18.32,
+      "chg_today": 4.21,
+      "pnl": 240.36,
+      "pnl_pct": 2.4,
       "rank_at_buy": 3,
       "score_at_buy": 56,
       "rec_at_buy": "短线做多",
@@ -971,6 +971,12 @@
       "date": "2026-12-08",
       "total_pnl": 78.71,
       "pct": 0.39354999999999996,
+      "anomalies": 0
+    },
+    {
+      "date": "2026-12-09",
+      "total_pnl": 94.47,
+      "pct": 0.47235000000000005,
       "anomalies": 0
     }
   ]
