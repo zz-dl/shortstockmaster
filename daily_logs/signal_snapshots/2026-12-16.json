@@ -1,0 +1,787 @@
+{
+  "date": "2026-12-16",
+  "source_app": "short_stockmaster",
+  "strategy": "daily_report_top10",
+  "rank_available": true,
+  "rank_status": "done",
+  "rank_total": 60,
+  "rank_error": "",
+  "scheduled_report_time": "14:45:00",
+  "generated_at_beijing": "2026-12-16 21:00:37",
+  "market_date": "2026-12-16",
+  "market_time": "2026-12-16 16:14:27",
+  "trade_execution_enabled": false,
+  "buy_execution_enabled": false,
+  "sell_execution_enabled": true,
+  "late_exit_enabled": true,
+  "records": [
+    {
+      "source_app": "short_stockmaster",
+      "strategy": "daily_report_top10",
+      "snapshot_date": "2026-12-16",
+      "snapshot_time": "21:00:37",
+      "sequence": 1,
+      "code": "002728",
+      "name": "特一药业",
+      "market": "A股",
+      "industry": "",
+      "rank": 1,
+      "score": 51,
+      "recommendation": "短线做多",
+      "signal_action": "daily_rank",
+      "price": 8.59,
+      "open": null,
+      "close": null,
+      "chg_pct": 4.0,
+      "vol_ratio": 3.17,
+      "turnover": 10.35,
+      "capital_net": null,
+      "market_state": "",
+      "weights": {},
+      "factors": {},
+      "news": [],
+      "raw": {
+        "code": "002728",
+        "name": "特一药业",
+        "market": "A股",
+        "price": 8.59,
+        "chg_pct": 4.0,
+        "vol_ratio": 3.17,
+        "turnover": 10.35,
+        "capital_net": 0.0,
+        "score": 51,
+        "rec": "短线做多",
+        "rec_color": "#00cc55",
+        "fund_flow_analysis": {
+          "label": "暂无主力资金数据",
+          "rating": "neutral",
+          "score_delta": 0,
+          "summary": "未取得真实主力资金数据，本项不参与加减分。",
+          "metrics": {
+            "rows": 0
+          },
+          "drivers": [],
+          "risks": [
+            "暂无真实主力资金数据"
+          ]
+        },
+        "trade_plan": {
+          "decision": "观察",
+          "confidence": "低",
+          "position_pct": 0,
+          "buy_plan": "暂不买入；等尾盘重新确认资金和价格是否继续共振。",
+          "sell_plan": "止损参考 8.37（约-2.6%）；止盈先看 9.0（约+4.8%）。若次日高开后量能跟不上或跌破买入日收盘/VWAP，优先减仓。最长持有3个交易日。",
+          "stop_loss_pct": 2.6,
+          "stop_loss_price": 8.37,
+          "take_profit_pct": 4.8,
+          "take_profit_price": 9.0,
+          "max_holding_days": 3,
+          "drivers": [
+            "量价温和放大",
+            "换手活跃但未失控",
+            "消息面偏多"
+          ],
+          "risk_flags": [
+            "暂无真实主力资金数据"
+          ],
+          "invalidations": [
+            "暂无真实主力资金数据",
+            "主力资金转为净流出",
+            "跌破买入日收盘价或盘中VWAP",
+            "板块热度退潮或出现突发利空"
+          ],
+          "factor_scores": {
+            "technical": 33,
+            "capital": 0,
+            "market": 0,
+            "news": 14,
+            "risk": 0
+          },
+          "composite_score": 67.5
+        },
+        "decision": "观察",
+        "confidence": "低",
+        "position_pct": 0,
+        "quick_score": 43,
+        "quick_rec": "观察",
+        "quick_decision": "观察",
+        "market_sentiment": {
+          "score": 47,
+          "label": "中性",
+          "color": "#ffcc00",
+          "details": [
+            {
+              "label": "上证",
+              "value": "-0.15%",
+              "code": "sh000001"
+            },
+            {
+              "label": "深证成指",
+              "value": "+0.32%",
+              "code": "sz399001"
+            },
+            {
+              "label": "创业板",
+              "value": "+1.29%",
+              "code": "sz399006"
+            },
+            {
+              "label": "VIX恐慌指数",
+              "value": "VIX 24.3 警惕"
+            },
+            {
+              "label": "外资情绪",
+              "value": "外资ETF -1.1% 流出信号"
+            }
+          ]
+        },
+        "detail_synced": true
+      },
+      "forward_returns": {
+        "next_open_pct": null,
+        "next_close_pct": null,
+        "return_5d_pct": null,
+        "return_20d_pct": null
+      }
+    },
+    {
+      "source_app": "short_stockmaster",
+      "strategy": "daily_report_top10",
+      "snapshot_date": "2026-12-16",
+      "snapshot_time": "21:00:37",
+      "sequence": 2,
+      "code": "603690",
+      "name": "至纯科技",
+      "market": "A股",
+      "industry": "",
+      "rank": 2,
+      "score": 50,
+      "recommendation": "短线做多",
+      "signal_action": "daily_rank",
+      "price": 20.08,
+      "open": null,
+      "close": null,
+      "chg_pct": 5.41,
+      "vol_ratio": 3.17,
+      "turnover": 13.49,
+      "capital_net": null,
+      "market_state": "",
+      "weights": {},
+      "factors": {},
+      "news": [],
+      "raw": {
+        "code": "603690",
+        "name": "至纯科技",
+        "market": "A股",
+        "price": 20.08,
+        "chg_pct": 5.41,
+        "vol_ratio": 3.17,
+        "turnover": 13.49,
+        "capital_net": 0.0,
+        "score": 50,
+        "rec": "短线做多",
+        "rec_color": "#00cc55",
+        "fund_flow_analysis": {
+          "label": "暂无主力资金数据",
+          "rating": "neutral",
+          "score_delta": 0,
+          "summary": "未取得真实主力资金数据，本项不参与加减分。",
+          "metrics": {
+            "rows": 0
+          },
+          "drivers": [],
+          "risks": [
+            "暂无真实主力资金数据"
+          ]
+        },
+        "trade_plan": {
+          "decision": "观察",
+          "confidence": "低",
+          "position_pct": 0,
+          "buy_plan": "暂不买入；等尾盘重新确认资金和价格是否继续共振。",
+          "sell_plan": "止损参考 19.56（约-2.6%）；止盈先看 21.04（约+4.8%）。若次日高开后量能跟不上或跌破买入日收盘/VWAP，优先减仓。最长持有3个交易日。",
+          "stop_loss_pct": 2.6,
+          "stop_loss_price": 19.56,
+          "take_profit_pct": 4.8,
+          "take_profit_price": 21.04,
+          "max_holding_days": 3,
+          "drivers": [
+            "量价温和放大",
+            "消息面偏多"
+          ],
+          "risk_flags": [
+            "暂无真实主力资金数据"
+          ],
+          "invalidations": [
+            "暂无真实主力资金数据",
+            "主力资金转为净流出",
+            "跌破买入日收盘价或盘中VWAP",
+            "板块热度退潮或出现突发利空"
+          ],
+          "factor_scores": {
+            "technical": 25,
+            "capital": 0,
+            "market": 0,
+            "news": 12,
+            "risk": 0
+          },
+          "composite_score": 63.0
+        },
+        "decision": "观察",
+        "confidence": "低",
+        "position_pct": 0,
+        "quick_score": 47,
+        "quick_rec": "观察",
+        "quick_decision": "观察",
+        "market_sentiment": {
+          "score": 47,
+          "label": "中性",
+          "color": "#ffcc00",
+          "details": [
+            {
+              "label": "上证",
+              "value": "-0.15%",
+              "code": "sh000001"
+            },
+            {
+              "label": "深证成指",
+              "value": "+0.32%",
+              "code": "sz399001"
+            },
+            {
+              "label": "创业板",
+              "value": "+1.29%",
+              "code": "sz399006"
+            },
+            {
+              "label": "VIX恐慌指数",
+              "value": "VIX 24.3 警惕"
+            },
+            {
+              "label": "外资情绪",
+              "value": "外资ETF -1.1% 流出信号"
+            }
+          ]
+        },
+        "detail_synced": true
+      },
+      "forward_returns": {
+        "next_open_pct": null,
+        "next_close_pct": null,
+        "return_5d_pct": null,
+        "return_20d_pct": null
+      }
+    },
+    {
+      "source_app": "short_stockmaster",
+      "strategy": "daily_report_top10",
+      "snapshot_date": "2026-12-16",
+      "snapshot_time": "21:00:37",
+      "sequence": 3,
+      "code": "603686",
+      "name": "福龙马",
+      "market": "A股",
+      "industry": "",
+      "rank": 3,
+      "score": 50,
+      "recommendation": "短线做多",
+      "signal_action": "daily_rank",
+      "price": 13.43,
+      "open": null,
+      "close": null,
+      "chg_pct": 6.17,
+      "vol_ratio": 3.09,
+      "turnover": 10.26,
+      "capital_net": null,
+      "market_state": "",
+      "weights": {},
+      "factors": {},
+      "news": [],
+      "raw": {
+        "code": "603686",
+        "name": "福龙马",
+        "market": "A股",
+        "price": 13.43,
+        "chg_pct": 6.17,
+        "vol_ratio": 3.09,
+        "turnover": 10.26,
+        "capital_net": 0.0,
+        "score": 50,
+        "rec": "短线做多",
+        "rec_color": "#00cc55",
+        "fund_flow_analysis": {
+          "label": "暂无主力资金数据",
+          "rating": "neutral",
+          "score_delta": 0,
+          "summary": "未取得真实主力资金数据，本项不参与加减分。",
+          "metrics": {
+            "rows": 0
+          },
+          "drivers": [],
+          "risks": [
+            "暂无真实主力资金数据"
+          ]
+        },
+        "trade_plan": {
+          "decision": "观察",
+          "confidence": "低",
+          "position_pct": 0,
+          "buy_plan": "暂不买入；等尾盘重新确认资金和价格是否继续共振。",
+          "sell_plan": "止损参考 13.08（约-2.6%）；止盈先看 14.07（约+4.8%）。若次日高开后量能跟不上或跌破买入日收盘/VWAP，优先减仓。最长持有3个交易日。",
+          "stop_loss_pct": 2.6,
+          "stop_loss_price": 13.08,
+          "take_profit_pct": 4.8,
+          "take_profit_price": 14.07,
+          "max_holding_days": 3,
+          "drivers": [
+            "量价温和放大",
+            "换手活跃但未失控",
+            "消息面偏多"
+          ],
+          "risk_flags": [
+            "暂无真实主力资金数据"
+          ],
+          "invalidations": [
+            "暂无真实主力资金数据",
+            "主力资金转为净流出",
+            "跌破买入日收盘价或盘中VWAP",
+            "板块热度退潮或出现突发利空"
+          ],
+          "factor_scores": {
+            "technical": 33,
+            "capital": 0,
+            "market": 0,
+            "news": 12,
+            "risk": 0
+          },
+          "composite_score": 65.8
+        },
+        "decision": "观察",
+        "confidence": "低",
+        "position_pct": 0,
+        "quick_score": 47,
+        "quick_rec": "观察",
+        "quick_decision": "观察",
+        "market_sentiment": {
+          "score": 47,
+          "label": "中性",
+          "color": "#ffcc00",
+          "details": [
+            {
+              "label": "上证",
+              "value": "-0.15%",
+              "code": "sh000001"
+            },
+            {
+              "label": "深证成指",
+              "value": "+0.32%",
+              "code": "sz399001"
+            },
+            {
+              "label": "创业板",
+              "value": "+1.29%",
+              "code": "sz399006"
+            },
+            {
+              "label": "VIX恐慌指数",
+              "value": "VIX 24.3 警惕"
+            },
+            {
+              "label": "外资情绪",
+              "value": "外资ETF -1.1% 流出信号"
+            }
+          ]
+        },
+        "detail_synced": true
+      },
+      "forward_returns": {
+        "next_open_pct": null,
+        "next_close_pct": null,
+        "return_5d_pct": null,
+        "return_20d_pct": null
+      }
+    },
+    {
+      "source_app": "short_stockmaster",
+      "strategy": "daily_report_top10",
+      "snapshot_date": "2026-12-16",
+      "snapshot_time": "21:00:37",
+      "sequence": 4,
+      "code": "002213",
+      "name": "大为股份",
+      "market": "A股",
+      "industry": "",
+      "rank": 4,
+      "score": 48,
+      "recommendation": "短线做多",
+      "signal_action": "daily_rank",
+      "price": 21.24,
+      "open": null,
+      "close": null,
+      "chg_pct": 5.62,
+      "vol_ratio": 2.99,
+      "turnover": 15.09,
+      "capital_net": null,
+      "market_state": "",
+      "weights": {},
+      "factors": {},
+      "news": [],
+      "raw": {
+        "code": "002213",
+        "name": "大为股份",
+        "market": "A股",
+        "price": 21.24,
+        "chg_pct": 5.62,
+        "vol_ratio": 2.99,
+        "turnover": 15.09,
+        "capital_net": 0.0,
+        "score": 48,
+        "rec": "短线做多",
+        "rec_color": "#00cc55",
+        "fund_flow_analysis": {
+          "label": "暂无主力资金数据",
+          "rating": "neutral",
+          "score_delta": 0,
+          "summary": "未取得真实主力资金数据，本项不参与加减分。",
+          "metrics": {
+            "rows": 0
+          },
+          "drivers": [],
+          "risks": [
+            "暂无真实主力资金数据"
+          ]
+        },
+        "trade_plan": {
+          "decision": "观察",
+          "confidence": "低",
+          "position_pct": 0,
+          "buy_plan": "暂不买入；等尾盘重新确认资金和价格是否继续共振。",
+          "sell_plan": "止损参考 20.69（约-2.6%）；止盈先看 22.26（约+4.8%）。若次日高开后量能跟不上或跌破买入日收盘/VWAP，优先减仓。最长持有3个交易日。",
+          "stop_loss_pct": 2.6,
+          "stop_loss_price": 20.69,
+          "take_profit_pct": 4.8,
+          "take_profit_price": 22.26,
+          "max_holding_days": 3,
+          "drivers": [
+            "量价温和放大",
+            "消息面偏多"
+          ],
+          "risk_flags": [
+            "暂无真实主力资金数据"
+          ],
+          "invalidations": [
+            "暂无真实主力资金数据",
+            "主力资金转为净流出",
+            "跌破买入日收盘价或盘中VWAP",
+            "板块热度退潮或出现突发利空"
+          ],
+          "factor_scores": {
+            "technical": 25,
+            "capital": 0,
+            "market": 0,
+            "news": 14,
+            "risk": 0
+          },
+          "composite_score": 61.6
+        },
+        "decision": "观察",
+        "confidence": "低",
+        "position_pct": 0,
+        "quick_score": 37,
+        "quick_rec": "观察",
+        "quick_decision": "观察",
+        "market_sentiment": {
+          "score": 47,
+          "label": "中性",
+          "color": "#ffcc00",
+          "details": [
+            {
+              "label": "上证",
+              "value": "-0.15%",
+              "code": "sh000001"
+            },
+            {
+              "label": "深证成指",
+              "value": "+0.32%",
+              "code": "sz399001"
+            },
+            {
+              "label": "创业板",
+              "value": "+1.29%",
+              "code": "sz399006"
+            },
+            {
+              "label": "VIX恐慌指数",
+              "value": "VIX 24.3 警惕"
+            },
+            {
+              "label": "外资情绪",
+              "value": "外资ETF -1.1% 流出信号"
+            }
+          ]
+        },
+        "detail_synced": true
+      },
+      "forward_returns": {
+        "next_open_pct": null,
+        "next_close_pct": null,
+        "return_5d_pct": null,
+        "return_20d_pct": null
+      }
+    },
+    {
+      "source_app": "short_stockmaster",
+      "strategy": "daily_report_top10",
+      "snapshot_date": "2026-12-16",
+      "snapshot_time": "21:00:37",
+      "sequence": 5,
+      "code": "600821",
+      "name": "金开新能",
+      "market": "A股",
+      "industry": "",
+      "rank": 5,
+      "score": 37,
+      "recommendation": "偏多观望",
+      "signal_action": "daily_rank",
+      "price": 5.55,
+      "open": null,
+      "close": null,
+      "chg_pct": 6.73,
+      "vol_ratio": 2.76,
+      "turnover": 10.94,
+      "capital_net": null,
+      "market_state": "",
+      "weights": {},
+      "factors": {},
+      "news": [],
+      "raw": {
+        "code": "600821",
+        "name": "金开新能",
+        "market": "A股",
+        "price": 5.55,
+        "chg_pct": 6.73,
+        "vol_ratio": 2.76,
+        "turnover": 10.94,
+        "capital_net": 0.0,
+        "score": 37,
+        "rec": "偏多观望",
+        "rec_color": "#55ee99",
+        "fund_flow_analysis": {
+          "label": "暂无主力资金数据",
+          "rating": "neutral",
+          "score_delta": 0,
+          "summary": "未取得真实主力资金数据，本项不参与加减分。",
+          "metrics": {
+            "rows": 0
+          },
+          "drivers": [],
+          "risks": [
+            "暂无真实主力资金数据"
+          ]
+        },
+        "trade_plan": {
+          "decision": "观察",
+          "confidence": "低",
+          "position_pct": 0,
+          "buy_plan": "暂不买入；等尾盘重新确认资金和价格是否继续共振。",
+          "sell_plan": "止损参考 5.41（约-2.6%）；止盈先看 5.82（约+4.8%）。若次日高开后量能跟不上或跌破买入日收盘/VWAP，优先减仓。最长持有3个交易日。",
+          "stop_loss_pct": 2.6,
+          "stop_loss_price": 5.41,
+          "take_profit_pct": 4.8,
+          "take_profit_price": 5.82,
+          "max_holding_days": 3,
+          "drivers": [
+            "换手活跃但未失控"
+          ],
+          "risk_flags": [
+            "暂无真实主力资金数据"
+          ],
+          "invalidations": [
+            "暂无真实主力资金数据",
+            "主力资金转为净流出",
+            "跌破买入日收盘价或盘中VWAP",
+            "板块热度退潮或出现突发利空"
+          ],
+          "factor_scores": {
+            "technical": 8,
+            "capital": 0,
+            "market": 0,
+            "news": 0,
+            "risk": 0
+          },
+          "composite_score": 39.8
+        },
+        "decision": "观察",
+        "confidence": "低",
+        "position_pct": 0,
+        "quick_score": 47,
+        "quick_rec": "观察",
+        "quick_decision": "观察",
+        "market_sentiment": {
+          "score": 47,
+          "label": "中性",
+          "color": "#ffcc00",
+          "details": [
+            {
+              "label": "上证",
+              "value": "-0.15%",
+              "code": "sh000001"
+            },
+            {
+              "label": "深证成指",
+              "value": "+0.32%",
+              "code": "sz399001"
+            },
+            {
+              "label": "创业板",
+              "value": "+1.29%",
+              "code": "sz399006"
+            },
+            {
+              "label": "VIX恐慌指数",
+              "value": "VIX 24.3 警惕"
+            },
+            {
+              "label": "外资情绪",
+              "value": "外资ETF -1.1% 流出信号"
+            }
+          ]
+        },
+        "detail_synced": true
+      },
+      "forward_returns": {
+        "next_open_pct": null,
+        "next_close_pct": null,
+        "return_5d_pct": null,
+        "return_20d_pct": null
+      }
+    },
+    {
+      "source_app": "short_stockmaster",
+      "strategy": "daily_report_top10",
+      "snapshot_date": "2026-12-16",
+      "snapshot_time": "21:00:37",
+      "sequence": 6,
+      "code": "301229",
+      "name": "纽泰格",
+      "market": "A股",
+      "industry": "",
+      "rank": 6,
+      "score": 37,
+      "recommendation": "偏多观望",
+      "signal_action": "daily_rank",
+      "price": 10.06,
+      "open": null,
+      "close": null,
+      "chg_pct": 5.56,
+      "vol_ratio": 3.52,
+      "turnover": 8.46,
+      "capital_net": null,
+      "market_state": "",
+      "weights": {},
+      "factors": {},
+      "news": [],
+      "raw": {
+        "code": "301229",
+        "name": "纽泰格",
+        "market": "A股",
+        "price": 10.06,
+        "chg_pct": 5.56,
+        "vol_ratio": 3.52,
+        "turnover": 8.46,
+        "capital_net": 0.0,
+        "score": 37,
+        "rec": "偏多观望",
+        "rec_color": "#55ee99",
+        "fund_flow_analysis": {
+          "label": "暂无主力资金数据",
+          "rating": "neutral",
+          "score_delta": 0,
+          "summary": "未取得真实主力资金数据，本项不参与加减分。",
+          "metrics": {
+            "rows": 0
+          },
+          "drivers": [],
+          "risks": [
+            "暂无真实主力资金数据"
+          ]
+        },
+        "trade_plan": {
+          "decision": "观察",
+          "confidence": "低",
+          "position_pct": 0,
+          "buy_plan": "暂不买入；等尾盘重新确认资金和价格是否继续共振。",
+          "sell_plan": "止损参考 9.8（约-2.6%）；止盈先看 10.54（约+4.8%）。若次日高开后量能跟不上或跌破买入日收盘/VWAP，优先减仓。最长持有3个交易日。",
+          "stop_loss_pct": 2.6,
+          "stop_loss_price": 9.8,
+          "take_profit_pct": 4.8,
+          "take_profit_price": 10.54,
+          "max_holding_days": 3,
+          "drivers": [
+            "换手活跃但未失控"
+          ],
+          "risk_flags": [
+            "暂无真实主力资金数据"
+          ],
+          "invalidations": [
+            "暂无真实主力资金数据",
+            "主力资金转为净流出",
+            "跌破买入日收盘价或盘中VWAP",
+            "板块热度退潮或出现突发利空"
+          ],
+          "factor_scores": {
+            "technical": 8,
+            "capital": 0,
+            "market": 0,
+            "news": 0,
+            "risk": 0
+          },
+          "composite_score": 39.8
+        },
+        "decision": "观察",
+        "confidence": "低",
+        "position_pct": 0,
+        "quick_score": 47,
+        "quick_rec": "观察",
+        "quick_decision": "观察",
+        "market_sentiment": {
+          "score": 47,
+          "label": "中性",
+          "color": "#ffcc00",
+          "details": [
+            {
+              "label": "上证",
+              "value": "-0.15%",
+              "code": "sh000001"
+            },
+            {
+              "label": "深证成指",
+              "value": "+0.32%",
+              "code": "sz399001"
+            },
+            {
+              "label": "创业板",
+              "value": "+1.29%",
+              "code": "sz399006"
+            },
+            {
+              "label": "VIX恐慌指数",
+              "value": "VIX 24.3 警惕"
+            },
+            {
+              "label": "外资情绪",
+              "value": "外资ETF -1.1% 流出信号"
+            }
+          ]
+        },
+        "detail_synced": true
+      },
+      "forward_returns": {
+        "next_open_pct": null,
+        "next_close_pct": null,
+        "return_5d_pct": null,
+        "return_20d_pct": null
+      }
+    }
+  ]
+}
