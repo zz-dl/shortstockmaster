@@ -871,6 +871,12 @@
       "total_pnl": -369.41,
       "pct": -1.84705,
       "anomalies": 0
+    },
+    {
+      "date": "2026-12-17",
+      "total_pnl": 0,
+      "pct": 0,
+      "anomalies": 0
     }
   ]
 }
